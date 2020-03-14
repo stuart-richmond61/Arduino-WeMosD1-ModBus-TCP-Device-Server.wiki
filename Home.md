@@ -2,7 +2,7 @@ Arduino-WeMosD1-ModBus-TCP-Device-Server
 
 Project to create a WIFI based Modbus TCP server running on the WeMos D1 Mini.  The server provides various device measurements as Modbus register addresses (see below table).
 
-The project is built using Arduino IDE configured with  WeMos D1 board option.  Steps to use applications:
+The project is built using Arduino IDE configured with  WeMos D1 board option.  Steps to use application:
 1) Build and load into WeMos board (from IDE)
     Note you need to update the secrets header file with your WIFI settings
 2) Determine the IP address of the device when first run (output is send to serial interface on startup)
